@@ -1,0 +1,54 @@
+Estructura de: C:/Users/ACER/Documents/GitHub/2026_B/InvestigaciónDeOperaciones
+==================================================
+
+InvestigaciónDeOperaciones/
+│   ├── Semana 10 Tecnica de choque .pptx
+│   ├── Semana 11 Problemas de transporte1 .pptx
+│   ├── Semana 11 Problemas probabilisticos.pptx
+│   ├── Semana 12 Problemas de asignación.pptx
+│   ├── Semana 13 Programacion por metas1.pptx
+│   ├── Semana 14 Programacion por metas2.pptx
+│   ├── Semana 15 Repaso.pptx
+│   ├── Semana 9 Problemas deterministicos .pptx
+│   ├── SILABO 2026 INV. OPERATIVA.pdf
+├── Semana01/
+│   │   ├── Clase 1 Conceptos generales1.pptx
+│   │   └── LINDO61.zip
+├── Semana02/
+│   │   └── Semana 2 Formulación de problemas Mezcla1.pptx
+├── Semana03/
+│   │   └── Semana 3 Metodo grafico1pptx.pptx
+├── Semana04/
+│   │   ├── Semana 4.1 Metodo simplex minimizar .pptx
+│   ├── Examen01/
+│   │   │   ├── Foto01.jpeg
+│   │   │   ├── Foto02.jpeg
+│   │   │   ├── Foto03.jpeg
+│   │   │   ├── Problema1_Grafico.png
+│   │   │   ├── Problema1_LINDO.txt
+│   │   │   ├── Problema2_Grafico.png
+│   │   │   ├── Problema2_LINDO.txt
+│   │   │   ├── Problema3_Grafico.png
+│   │   │   ├── Problema3_LINDO.txt
+│   │   │   ├── Solucion_Examen01.md
+│   │   │   └── WhatsApp Image 2026-09-25 at 2.50.01 PM.jpeg
+├── Semana05/
+│   │   └── Semana 5 Analisi de sensibilidad1.pptx
+├── Semana06/
+│   │   └── Semana 6 Analisi de sensibilidad2.pptx
+├── Semana07/
+│   │   └── Semana 7 Programación entera.pptx
+├── Semana08/
+│   │   ├── Semana 7 Programación binaria .pptx
+│   ├── Examen/
+│   │   │   ├── EXAMEN PARCIAL 2026-2.docx
+│   │   │   ├── JEFFERSON AARON RIVERA FERNANDEZ.docx
+│   │   │   └── VillanuevaPortellaJhonGesell.docx
+├── Semana09/
+├── Semana10/
+├── Semana11/
+├── Semana12/
+├── Semana13/
+├── Semana14/
+├── Semana15/
+├── Semana16/
